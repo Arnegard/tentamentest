@@ -1,0 +1,35 @@
+{
+  "total_answered": 3,
+  "total_correct": 3,
+  "sessions": 0,
+  "question_stats": {
+    "Vad är en aktiveringsfunktion?": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0
+    },
+    "Vad står ANN för?": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0
+    },
+    "Varför används dimensionsreduktion?": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0
+    }
+  },
+  "category_stats": {
+    "Neurala nätverk": {
+      "seen": 2,
+      "correct": 2
+    },
+    "Dimensionsreduktion": {
+      "seen": 1,
+      "correct": 1
+    }
+  },
+  "wrong_history": [],
+  "best_score_percent": 0.0,
+  "last_session": null
+}
